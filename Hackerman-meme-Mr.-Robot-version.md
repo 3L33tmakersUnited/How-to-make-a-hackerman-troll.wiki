@@ -1,0 +1,1 @@
+The meme which has Elliot Anderson (Rami Malek) in front of a background from a crowd funded movie called Kung Fury. The meme is usually used for showing a person who has high self esteem for solving simple problems. 
