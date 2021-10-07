@@ -1,1 +1,1 @@
-DoNt PrEs hIdEnLrE.ExE iT wIl B CoRuPtD. JsT DnT pReS iT PlZ
+READ THE 
